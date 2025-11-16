@@ -8,3 +8,9 @@ export type HeaderAction = {
   icon: React.ReactNode;
   action: () => void;
 };
+
+export type SocialLink = {
+  name: string;
+  url: string;
+  icon: string;
+};
